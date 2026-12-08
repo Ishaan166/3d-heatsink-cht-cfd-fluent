@@ -16,7 +16,7 @@ Steady-state 3D Conjugate Heat Transfer (CHT) simulation of an 11-fin aluminum h
 ## 3. Quantitative Results Summary
 
 | Performance Metric | Value | Engineering Note |
-| :--- | :--- | :--- |
+
 | **Average Base Temperature ($T_{\text{base,avg}}$)** | `54.91 °C` | `29.91 °C` rise above `25 °C` ambient |
 | **Peak Solid Temperature ($T_{\text{max}}$)** | `57.85 °C` | `2.94 °C` conductive spreading gradient across base |
 | **Base-to-Ambient Thermal Resistance ($R_{\text{th}}$)** | `0.60 °C/W` | Keeps junction well below `85 °C` electronics limit |
