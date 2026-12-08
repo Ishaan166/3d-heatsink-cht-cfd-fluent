@@ -1,4 +1,4 @@
-# 3D Conjugate Heat Transfer (CHT) Analysis of an Aluminum Heat Sink.
+# 3D Conjugate Heat Transfer (CHT) Analysis of an Aluminum Heat Sink
 
 Steady-state 3D Conjugate Heat Transfer (CHT) simulation of an 11-fin aluminum heat sink under forced-air cross-flow cooling using **Ansys Discovery** and **Ansys Fluent (2026 R1)**.
 
